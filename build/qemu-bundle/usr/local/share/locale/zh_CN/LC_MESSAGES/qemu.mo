@@ -1,0 +1,1 @@
+/home/un1c4on/LolBypass/qemu/build/po/zh_CN/LC_MESSAGES/qemu.mo

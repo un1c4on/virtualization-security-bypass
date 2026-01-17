@@ -1,0 +1,586 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /home/un1c4on/LolBypass/qemu
+Build dir: /home/un1c4on/LolBypass/qemu/build
+Build type: native build
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: qemu
+Project version: 10.2.50
+C compiler for the host machine: cc -m64 (gcc 15.2.1 "cc (GCC) 15.2.1 20251112")
+C linker for the host machine: cc -m64 ld.bfd 2.45.1
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program scripts/symlink-install-tree.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/symlink-install-tree.py)
+Program sh found: YES (/usr/bin/sh)
+Program python3 found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3)
+Compiler for language rust skipped: feature rust disabled
+Program iasl found: NO
+Program bzip2 found: YES (/usr/bin/bzip2)
+Compiler for C supports arguments -fno-link-libatomic: NO 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Checking if "-fzero-call-used-regs=used-gpr" compiles: YES 
+Compiler for C supports arguments -ftrivial-auto-var-init=zero: YES 
+Compiler for C supports arguments -fzero-call-used-regs=used-gpr: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wendif-labels: YES 
+Compiler for C supports arguments -Wexpansion-to-defined: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-y2k: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough=2: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-declaration: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow=local: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wvla: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wno-gnu-variable-sized-type-not-at-end: NO 
+Compiler for C supports arguments -Wno-initializer-overrides: NO 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-psabi: YES 
+Compiler for C supports arguments -Wno-shift-negative-value: YES 
+Compiler for C supports arguments -Wno-string-plus-int: NO 
+Compiler for C supports arguments -Wno-tautological-type-limit-compare: NO 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Program cgcc found: NO
+Library m found: YES
+Run-time dependency threads found: YES
+Library util found: YES
+Run-time dependency appleframeworks found: NO (tried framework)
+Found pkg-config: YES (/usr/bin/pkg-config) 2.5.1
+Run-time dependency xencontrol found: NO (tried pkgconfig)
+Library xenstore found: NO
+Library xenctrl found: NO
+Library xendevicemodel found: NO
+Library xenforeignmemory found: NO
+Library xengnttab found: NO
+Library xenevtchn found: NO
+Library xentoolcore found: NO
+Run-time dependency glib-2.0 found: YES 2.86.3
+Run-time dependency gmodule-no-export-2.0 found: YES 2.86.3
+Run-time dependency gio-2.0 found: YES 2.86.3
+Program gdbus-codegen found: YES (/usr/bin/gdbus-codegen)
+Run-time dependency gio-unix-2.0 found: YES 2.86.3
+Program scripts/xml-preprocess.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/xml-preprocess.py)
+Run-time dependency pixman-1 found: YES 0.46.4
+Run-time dependency zlib found: YES 1.3.1
+Has header "libaio.h" : YES 
+Library aio found: YES
+Run-time dependency liburing found: YES 2.13
+Dependency libnfs found: [1;31mNO[0m. Found 16.2.0 but need: '<6.0.0' ; matched: '>=1.9.3'
+Run-time dependency libnfs found: NO (tried pkgconfig)
+Run-time dependency appleframeworks found: NO (tried framework)
+Run-time dependency appleframeworks found: NO (tried framework)
+Run-time dependency libseccomp found: YES 2.5.6
+Header "seccomp.h" has symbol "SCMP_FLTATR_API_SYSRAWRC" with dependency libseccomp: YES 
+Has header "cap-ng.h" : YES 
+Library cap-ng found: YES
+Run-time dependency xkbcommon found: YES 1.13.1
+Run-time dependency slirp found: YES 4.9.1
+Has header "libvdeplug.h" : YES 
+Library vdeplug found: YES
+Run-time dependency libpulse found: YES 17.0-98-gb096
+Run-time dependency alsa found: YES 1.2.14
+Run-time dependency jack found: YES 1.9.22
+Run-time dependency libpipewire-0.3 found: YES 1.4.9
+Run-time dependency sndio found: YES 1.10.0
+Run-time dependency spice-protocol found: YES 0.14.5
+Run-time dependency spice-server found: YES 0.16.0
+Checking for function "shm_open" : YES 
+Run-time dependency libiscsi found: NO (tried pkgconfig)
+Run-time dependency libzstd found: YES 1.5.7
+Run-time dependency qpl found: NO (tried pkgconfig)
+Run-time dependency libwd found: NO (tried pkgconfig)
+Run-time dependency libwd_comp found: NO (tried pkgconfig)
+Run-time dependency qatzip found: NO (tried pkgconfig)
+Run-time dependency virglrenderer found: YES 1.2.0
+Run-time dependency rutabaga_gfx_ffi found: YES 0.1.75
+Run-time dependency blkio found: NO (tried pkgconfig)
+Run-time dependency libcurl found: YES 8.17.0
+Run-time dependency libudev found: YES 259
+Run-time dependency igvm found: NO (tried pkgconfig)
+Library mpathpersist found: NO
+Run-time dependency ncursesw found: YES 6.5.20240427
+Has header "brlapi.h" : YES 
+Library brlapi found: YES
+Run-time dependency sdl2 found: YES 2.32.60
+Run-time dependency sdl2_image found: YES 2.8.8
+Library rados found: NO
+Has header "rbd/librbd.h" : NO 
+Run-time dependency glusterfs-api found: NO (tried pkgconfig)
+Run-time dependency libssh found: YES 0.11.3
+Has header "bzlib.h" : YES 
+Library bz2 found: YES
+Has header "lzfse.h" : NO 
+Has header "sys/soundcard.h" : YES 
+Run-time dependency epoxy found: YES 1.5.10
+Has header "epoxy/egl.h" with dependency epoxy: YES 
+Run-time dependency gbm found: YES 25.3.2-arch1.1
+Run-time dependency libcbor found: YES 0.12.0
+Run-time dependency gnutls found: YES 3.8.11
+Run-time dependency capstone found: YES 5.0.6
+Run-time dependency gmp found: YES 6.3.0
+Run-time dependency gtk+-3.0 found: YES 3.24.51
+Run-time dependency gtk+-x11-3.0 found: YES 3.24.51
+Run-time dependency vte-2.91 found: YES 0.82.2
+Run-time dependency x11 found: YES 1.8.12
+Run-time dependency libpng found: YES 1.6.53
+Run-time dependency libjpeg found: YES 3.1.2
+Has header "sasl/sasl.h" : YES 
+Library sasl2 found: YES
+Has header "security/pam_appl.h" : YES 
+Library pam found: YES
+Has header "snappy-c.h" : YES 
+Library snappy found: YES
+Has header "lzo/lzo1x.h" : YES 
+Library lzo2 found: YES
+Has header "numa.h" : YES 
+Library numa found: YES
+Library fdt found: YES
+Has header "rdma/rdma_cma.h" : YES 
+Library rdmacm found: YES
+Library ibverbs found: YES
+Run-time dependency libcacard found: YES 2.8.1
+Run-time dependency u2f-emu found: NO (tried pkgconfig)
+Run-time dependency canokey-qemu found: NO (tried pkgconfig)
+Run-time dependency libusbredirparser-0.5 found: YES 0.15.0
+Run-time dependency libusb-1.0 found: YES 1.0.29
+Run-time dependency libpmem found: NO (tried pkgconfig)
+Run-time dependency libdaxctl found: YES 79
+Run-time dependency libtasn1 found: YES 4.20.0
+Run-time dependency libkeyutils found: YES 1.6.3
+Checking for function "gettid" : YES 
+Run-time dependency libselinux found: NO (tried pkgconfig)
+Checking for function "malloc_trim" : YES 
+Run-time dependency fuse3 found: YES 3.17.4
+Run-time dependency libbpf found: YES 1.6.2
+Run-time dependency libxdp found: YES 1.5.7
+Run-time dependency libdw found: YES 0.194
+Header "linux/fs.h" has symbol "FIFREEZE" : YES 
+Header "linux/fs.h" has symbol "FITRIM" : YES 
+Checking for function "numa_has_preferred_many" with dependency -lnuma: YES 
+Has header "sys/epoll.h" : YES 
+Has header "linux/magic.h" : YES 
+Has header "valgrind/valgrind.h" : NO 
+Has header "linux/btrfs.h" : YES 
+Has header "libdrm/drm.h" : YES 
+Has header "linux/openat2.h" : YES 
+Has header "pty.h" : YES 
+Has header "sys/disk.h" : NO 
+Has header "sys/ioccom.h" : NO 
+Has header "sys/kcov.h" : NO 
+Checking for function "close_range" : YES 
+Checking for function "accept4" : YES 
+Checking for function "clock_adjtime" : YES 
+Checking for function "dup3" : YES 
+Checking for function "fallocate" : YES 
+Checking for function "posix_fallocate" : YES 
+Checking for function "sched_getcpu" : NO 
+Checking for function "posix_memalign" : YES 
+Checking for function "_aligned_malloc" : NO 
+Checking for function "valloc" : YES 
+Checking for function "memalign" : YES 
+Checking for function "ppoll" : YES 
+Checking for function "preadv" : YES 
+Checking for function "pthread_fchdir_np" : NO 
+Checking for function "sendfile" : YES 
+Checking for function "setns" : YES 
+Checking for function "unshare" : YES 
+Checking for function "syncfs" : YES 
+Checking for function "sync_file_range" : YES 
+Checking for function "timerfd_create" : YES 
+Checking for function "getloadavg" : YES 
+Checking for function "htonll" : NO 
+Checking for function "copy_file_range" : YES 
+Checking for function "getifaddrs" : YES 
+Checking for function "openpty" with dependency -lutil: YES 
+Checking for function "strchrnul" : YES 
+Checking for function "system" : YES 
+Checking for function "ibv_advise_mr" with dependencies -lrdmacm, -libverbs: YES 
+Header "sys/inotify.h" has symbol "inotify_init" : YES 
+Header "sys/inotify.h" has symbol "inotify_init1" : YES 
+Header "linux/blkzoned.h" has symbol "BLKOPENZONE" : YES 
+Header "sys/epoll.h" has symbol "epoll_create1" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_PUNCH_HOLE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_KEEP_SIZE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_ZERO_RANGE" : YES 
+Has header "linux/fiemap.h" : YES 
+Header "linux/fs.h" has symbol "FS_IOC_FIEMAP" : YES 
+Header "sched.h" has symbol "getcpu" : YES 
+Checking for function "getrandom" : YES 
+Header "sys/random.h" has symbol "GRND_NONBLOCK" : YES 
+Header "sys/prctl.h" has symbol "PR_SET_TIMERSLACK" : YES 
+Header "linux/rtnetlink.h" has symbol "IFLA_PROTO_DOWN" : YES 
+Header "sys/sysmacros.h" has symbol "makedev" : YES 
+Header "getopt.h" has symbol "optreset" : NO 
+Header "netinet/in.h" has symbol "IPPROTO_MPTCP" : YES 
+Header "libaio.h" has symbol "io_prep_pwritev2" : YES 
+Header "liburing.h" has symbol "io_uring_prep_writev2" : YES 
+Header "liburing.h" has symbol "io_uring_cq_has_overflow" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPCNT" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPIDLE" : YES 
+Header "netinet/tcp.h" has symbol "TCP_KEEPINTVL" : YES 
+Checking whether type "struct sigevent" has member "sigev_notify_thread_id" : NO 
+Checking whether type "struct stat" has member "st_atim" : YES 
+Checking whether type "struct blk_zone" has member "capacity" : YES 
+Checking for type "struct iovec" : YES 
+Checking for type "struct utmpx" : YES 
+Checking for type "struct mmsghdr" : YES 
+Header "asm/hwprobe.h" has symbol "RISCV_HWPROBE_EXT_ZBA" : NO 
+Header "linux/vm_sockets.h" has symbol "AF_VSOCK" : YES 
+Checking for function "spice_qxl_gl_scanout2" with dependency spice-server: YES 
+Checking for size of "void *" : 8 
+Program scripts/minikconf.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/minikconf.py)
+Configuring x86_64-softmmu-config-target.h using configuration
+Configuring x86_64-softmmu-config-devices.mak with command
+Reading depfile: /home/un1c4on/LolBypass/qemu/build/meson-private/x86_64-softmmu-config-devices.mak.d
+Configuring x86_64-softmmu-config-devices.h using configuration
+Program scripts/make-config-poison.sh found: YES (/home/un1c4on/LolBypass/qemu/scripts/make-config-poison.sh)
+
+Executing subproject libvhost-user 
+
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: libvhost-user
+Project version: undefined
+C compiler for the host machine: cc -m64 (gcc 15.2.1 "cc (GCC) 15.2.1 20251112")
+C linker for the host machine: cc -m64 ld.bfd 2.45.1
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Wstrict-aliasing: YES 
+Dependency threads found: YES unknown (cached)
+Dependency glib-2.0 found: YES 2.86.3 (overridden)
+Build targets in project: 4
+Subproject libvhost-user finished.
+
+
+Executing subproject libvduse 
+
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: libvduse
+Project version: undefined
+C compiler for the host machine: cc -m64 (gcc 15.2.1 "cc (GCC) 15.2.1 20251112")
+C linker for the host machine: cc -m64 ld.bfd 2.45.1
+Compiler for C supports arguments -Wsign-compare: YES (cached)
+Compiler for C supports arguments -Wdeclaration-after-statement: YES (cached)
+Compiler for C supports arguments -Wstrict-aliasing: YES (cached)
+Build targets in project: 5
+Subproject libvduse finished.
+
+Configuring config-host.h using configuration
+Configuring run using configuration
+Program scripts/hxtool found: YES (/home/un1c4on/LolBypass/qemu/scripts/hxtool)
+Program scripts/shaderinclude.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/shaderinclude.py)
+Program scripts/qapi-gen.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/qapi-gen.py)
+Program scripts/qemu-version.sh found: YES (/home/un1c4on/LolBypass/qemu/scripts/qemu-version.sh)
+
+Executing subproject keycodemapdb 
+
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: keycodemapdb
+Project version: undefined
+Program tools/keymap-gen found: YES (/home/un1c4on/LolBypass/qemu/subprojects/keycodemapdb/tools/keymap-gen)
+Build targets in project: 431
+Subproject keycodemapdb finished.
+
+Program scripts/decodetree.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/decodetree.py)
+Program ../scripts/modules/module_block.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/block/../scripts/modules/module_block.py)
+Program ../scripts/block-coroutine-wrapper.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/block/../scripts/block-coroutine-wrapper.py)
+Configuring qemu-plugin.symbols with command
+Program scripts/modinfo-collect.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/modinfo-collect.py)
+Program scripts/modinfo-generate.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/modinfo-generate.py)
+Program nm found: YES
+Program scripts/undefsym.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/undefsym.py)
+Program scripts/feature_to_c.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/feature_to_c.py)
+Program scripts/rust/rust_root_crate.sh found: YES (/home/un1c4on/LolBypass/qemu/scripts/rust/rust_root_crate.sh)
+Configuring 50-qemu-gpu.json using configuration
+Configuring 50-edk2-i386-secure.json using configuration
+Configuring 50-edk2-x86_64-secure.json using configuration
+Configuring 60-edk2-aarch64.json using configuration
+Configuring 60-edk2-arm.json using configuration
+Configuring 60-edk2-i386.json using configuration
+Configuring 60-edk2-x86_64.json using configuration
+Configuring 60-edk2-loongarch64.json using configuration
+Configuring 60-edk2-riscv64.json using configuration
+Program dtc found: YES (/usr/bin/dtc)
+Program /home/un1c4on/LolBypass/qemu/build/pyvenv/bin/sphinx-build skipped: feature docs disabled
+Program bash found: YES 5.3.9 5.3.9 (/usr/bin/bash)
+Program /home/un1c4on/LolBypass/qemu/scripts/decodetree.py found: YES (/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/decodetree.py)
+
+Executing subproject berkeley-softfloat-3 
+
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: berkeley-softfloat-3
+Project version: undefined
+C compiler for the host machine: cc -m64 (gcc 15.2.1 "cc (GCC) 15.2.1 20251112")
+C linker for the host machine: cc -m64 ld.bfd 2.45.1
+Configuring platform.h using configuration
+Build targets in project: 602
+Subproject berkeley-softfloat-3 finished.
+
+
+Executing subproject berkeley-testfloat-3 
+
+WARNING: failed to process netrc file: bad follower token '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' (/home/un1c4on/.netrc, line 2).
+Project name: berkeley-testfloat-3
+Project version: undefined
+C compiler for the host machine: cc -m64 (gcc 15.2.1 "cc (GCC) 15.2.1 20251112")
+C linker for the host machine: cc -m64 ld.bfd 2.45.1
+Configuring platform.h using configuration
+Compiler for C supports arguments -Wno-ignored-pragmas: NO 
+Build targets in project: 604
+Subproject berkeley-testfloat-3 finished.
+
+Program diff found: YES (/usr/bin/diff)
+Program dbus-daemon found: YES (/usr/bin/dbus-daemon)
+Run-time dependency gvnc-1.0 found: YES 1.5.0
+Run-time dependency sysprof-capture-4 found: YES 49.0
+Run-time dependency glib-2.0 found: YES 2.86.3
+Program initrd-stress.sh found: YES (/home/un1c4on/LolBypass/qemu/tests/migration-stress/initrd-stress.sh)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Build targets in project: 833
+
+qemu 10.2.50
+
+  Build environment
+    Build directory                 : /home/un1c4on/LolBypass/qemu/build
+    Source path                     : /home/un1c4on/LolBypass/qemu
+    Download dependencies           : YES
+
+  Directories
+    Install prefix                  : /usr/local
+    BIOS directory                  : share/qemu
+    firmware path                   : share/qemu-firmware
+    binary directory                : /usr/local/bin
+    library directory               : /usr/local/lib
+    module directory                : lib/qemu
+    libexec directory               : /usr/local/libexec
+    include directory               : /usr/local/include
+    config directory                : /usr/local/etc
+    local state directory           : /var/local
+    Manual directory                : /usr/local/share/man
+    Doc directory                   : /usr/local/share/doc
+
+  Host binaries
+    python                          : /home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 (version: 3.13)
+    sphinx-build                    : NO
+    gdb                             : 
+    iasl                            : NO
+    genisoimage                     : 
+    smbd                            : /usr/sbin/smbd
+
+  Configurable features
+    Documentation                   : NO
+    system-mode emulation           : YES
+    user-mode emulation             : NO
+    block layer                     : YES
+    Install blobs                   : YES
+    module support                  : NO
+    fuzzing support                 : NO
+    Audio drivers                   : pa sndio oss
+    Trace backends                  : log
+    QOM debugging                   : YES
+    Relocatable install             : YES
+    vhost-kernel support            : YES
+    vhost-net support               : YES
+    vhost-user support              : YES
+    vhost-user-crypto support       : YES
+    vhost-user-blk server support   : YES
+    vhost-vdpa support              : YES
+    build guest agent               : YES
+
+  Compilation
+    host CPU                        : x86_64
+    host endianness                 : little
+    C compiler                      : cc -m64
+    Host C compiler                 : cc -m64
+    C++ compiler                    : NO
+    Objective-C compiler            : NO
+    Rust support                    : NO
+    CFLAGS                          : -g -O2
+    QEMU_CFLAGS                     : -mcx16 -msse2 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -fno-strict-aliasing -fno-common -fwrapv -ftrivial-auto-var-init=zero -fzero-call-used-regs=used-gpr -fstack-protector-strong
+    QEMU_LDFLAGS                    : -fstack-protector-strong -Wl,-z,relro -Wl,-z,now
+    link-time optimization (LTO)    : NO
+    PIE                             : YES
+    static build                    : NO
+    malloc trim support             : YES
+    membarrier                      : NO
+    debug graph lock                : NO
+    debug stack usage               : NO
+    mutex debugging                 : NO
+    memory allocator                : system
+    avx2 optimization               : YES
+    avx512bw optimization           : YES
+    gcov                            : NO
+    thread sanitizer                : NO
+    CFI support                     : NO
+    strip binaries                  : NO
+    sparse                          : NO
+    mingw32 support                 : NO
+
+  Cross compilers
+    x86_64                          : cc
+
+  Targets and accelerators
+    KVM support                     : YES
+    HVF support                     : NO
+    WHPX support                    : NO
+    NVMM support                    : NO
+    MSHV support                    : YES
+    Xen support                     : NO
+    Xen emulation                   : YES
+    TCG support                     : YES
+    TCG backend                     : native (x86_64)
+    TCG plugins                     : YES
+    TCG debug enabled               : NO
+    target list                     : x86_64-softmmu
+    default devices                 : YES
+    out of process emulation        : YES
+    vfio-user server                : NO
+
+  Block layer support
+    coroutine backend               : ucontext
+    coroutine pool                  : YES
+    Block whitelist (rw)            : 
+    Block whitelist (ro)            : 
+    Use block whitelist in tools    : NO
+    VirtFS (9P) support             : YES
+    replication support             : YES
+    bochs support                   : YES
+    cloop support                   : YES
+    dmg support                     : YES
+    qcow v1 support                 : YES
+    vdi support                     : YES
+    vhdx support                    : YES
+    vmdk support                    : YES
+    vpc support                     : YES
+    vvfat support                   : YES
+    qed support                     : YES
+    parallels support               : YES
+    FUSE exports                    : [1;32mYES[0m [1;36m3.17.4[0m
+    VDUSE block exports             : YES
+
+  Crypto
+    TLS priority                    : NORMAL
+    GNUTLS support                  : [1;32mYES[0m [1;36m3.8.11[0m
+      GNUTLS bug 1717 workaround    : NO
+    libgcrypt                       : NO
+    nettle                          : NO
+    SM4 ALG support                 : NO
+    SM3 ALG support                 : NO
+    AF_ALG support                  : NO
+    rng-none                        : NO
+    Linux keyring                   : YES
+    Linux keyutils                  : [1;32mYES[0m [1;36m1.6.3[0m
+
+  User interface
+    D-Bus display                   : YES
+    SDL support                     : [1;32mYES[0m [1;36m2.32.60[0m
+    SDL image support               : [1;32mYES[0m [1;36m2.8.8[0m
+    GTK support                     : YES
+    pixman                          : [1;32mYES[0m [1;36m0.46.4[0m
+    VTE support                     : [1;32mYES[0m [1;36m0.82.2[0m
+    PNG support                     : [1;32mYES[0m [1;36m1.6.53[0m
+    VNC support                     : YES
+    VNC SASL support                : YES
+    VNC JPEG support                : [1;32mYES[0m [1;36m3.1.2[0m
+    spice protocol support          : [1;32mYES[0m [1;36m0.14.5[0m
+      spice server support          : [1;32mYES[0m [1;36m0.16.0[0m
+    curses support                  : YES
+    brlapi support                  : YES
+
+  Graphics backends
+    VirGL support                   : [1;32mYES[0m [1;36m1.2.0[0m
+    Rutabaga support                : [1;32mYES[0m [1;36m0.1.75[0m
+
+  Audio backends
+    OSS support                     : YES
+    sndio support                   : [1;32mYES[0m [1;36m1.10.0[0m
+    ALSA support                    : [1;32mYES[0m [1;36m1.2.14[0m
+    PulseAudio support              : [1;32mYES[0m [1;36m17.0-98-gb096[0m
+    PipeWire support                : [1;32mYES[0m [1;36m1.4.9[0m
+    JACK support                    : [1;32mYES[0m [1;36m1.9.22[0m
+
+  Network backends
+    AF_XDP support                  : [1;32mYES[0m [1;36m1.5.7[0m
+    passt support                   : YES
+    slirp support                   : [1;32mYES[0m [1;36m4.9.1[0m
+    vde support                     : YES
+    netmap support                  : NO
+    l2tpv3 support                  : YES
+
+  Dependencies
+    libtasn1                        : [1;32mYES[0m [1;36m4.20.0[0m
+    PAM                             : YES
+    iconv support                   : YES
+    blkio support                   : NO
+    curl support                    : [1;32mYES[0m [1;36m8.17.0[0m
+    Multipath support               : NO
+    Linux AIO support               : YES
+    Linux io_uring support          : [1;32mYES[0m [1;36m2.13[0m
+    ATTR/XATTR support              : YES
+    RDMA support                    : YES
+    fdt support                     : YES
+    libcap-ng support               : YES
+    bpf support                     : [1;32mYES[0m [1;36m1.6.2[0m
+    rbd support                     : NO
+    smartcard support               : [1;32mYES[0m [1;36m2.8.1[0m
+    U2F support                     : NO
+    libusb                          : [1;32mYES[0m [1;36m1.0.29[0m
+    usb net redir                   : [1;32mYES[0m [1;36m0.15.0[0m
+    OpenGL support (epoxy)          : [1;32mYES[0m [1;36m1.5.10[0m
+    GBM                             : [1;32mYES[0m [1;36m25.3.2-arch1.1[0m
+    libiscsi support                : NO
+    libnfs support                  : NO
+    seccomp support                 : [1;32mYES[0m [1;36m2.5.6[0m
+    GlusterFS support               : NO
+    hv-balloon support              : YES
+    TPM support                     : YES
+    IGVM support                    : NO
+    libssh support                  : [1;32mYES[0m [1;36m0.11.3[0m
+    lzo support                     : YES
+    snappy support                  : YES
+    bzip2 support                   : YES
+    lzfse support                   : NO
+    zstd support                    : [1;32mYES[0m [1;36m1.5.7[0m
+    Query Processing Library support: NO
+    UADK Library support            : NO
+    qatzip support                  : NO
+    NUMA host support               : YES
+    capstone                        : [1;32mYES[0m [1;36m5.0.6[0m
+    libpmem support                 : NO
+    libdaxctl support               : [1;32mYES[0m [1;36m79[0m
+    libcbor support                 : [1;32mYES[0m [1;36m0.12.0[0m
+    libudev                         : [1;32mYES[0m [1;36m259[0m
+    FUSE lseek                      : YES
+    selinux                         : NO
+    libdw                           : [1;32mYES[0m [1;36m0.194[0m
+    valgrind                        : NO
+
+  Subprojects
+    berkeley-softfloat-3            : YES
+    berkeley-testfloat-3            : YES
+    keycodemapdb                    : YES
+    libvduse                        : YES
+    libvhost-user                   : YES
+
+  User defined options
+    Native files                    : config-meson.cross
+    docs                            : disabled
+    kvm                             : enabled
+    plugins                         : true
+    tpm                             : enabled
+
+Found ninja-1.13.2 at /usr/bin/ninja
+Running postconf script '/home/un1c4on/LolBypass/qemu/build/pyvenv/bin/python3 /home/un1c4on/LolBypass/qemu/scripts/symlink-install-tree.py'

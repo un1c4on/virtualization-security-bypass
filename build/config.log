@@ -1,0 +1,57 @@
+# QEMU configure log Cum 16 Oca 2026 12:00:44 +03
+# Configured with: '/home/un1c4on/LolBypass/qemu/configure' '--target-list=x86_64-softmmu' '--enable-kvm' '--enable-tpm'
+
+#
+
+funcs: do_compiler do_cc compile_object check_define main
+lines: 119 124 337 346 0
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+
+funcs: do_compiler do_cc compile_object check_define main
+lines: 119 124 337 380 0
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: hata: #error __i386__ not defined
+    2 | #error __i386__ not defined
+      |  ^~~~~
+
+funcs: do_compiler do_cc compile_object check_define main
+lines: 119 124 337 382 0
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+
+funcs: do_compiler do_cc compile_object check_define main
+lines: 119 124 337 383 0
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: hata: #error __ILP32__ not defined
+    2 | #error __ILP32__ not defined
+      |  ^~~~~
+
+funcs: do_compiler do_cc compile_object main
+lines: 119 124 920 0
+cc -m64 -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+
+funcs: do_compiler do_cc compile_prog main
+lines: 119 130 1096 0
+cc -m64 -Werror -fPIE -DPIE -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -pie
+
+funcs: do_compiler do_cc compile_prog main
+lines: 119 130 1161 0
+cc -m64 -o config-temp/qemu-conf.exe config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:3: hata: #error LITTLE
+    2 | # error LITTLE
+      |   ^~~~~
+
+funcs: do_compiler probe_target_compiler main
+lines: 1610 1727 0
+cc -m32 -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+
+funcs: do_compiler probe_target_compiler main
+lines: 1611 1727 0
+cc -m32 -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc
+
+funcs: do_compiler probe_target_compiler main
+lines: 1610 1822 0
+cc -m64 -mcx16 -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+
+funcs: do_compiler probe_target_compiler main
+lines: 1611 1822 0
+cc -m64 -mcx16 -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc

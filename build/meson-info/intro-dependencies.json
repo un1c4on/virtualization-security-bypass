@@ -1,0 +1,1110 @@
+[
+  {
+    "name": "threads",
+    "type": "system",
+    "version": "unknown",
+    "compile_args": [
+      "-pthread"
+    ],
+    "link_args": [
+      "-pthread"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "threads"
+    ]
+  },
+  {
+    "name": "glib-2.0",
+    "type": "pkgconfig",
+    "version": "2.86.3",
+    "compile_args": [
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libglib-2.0.a",
+      "/usr/lib/libatomic.a",
+      "-lm",
+      "/usr/lib/libsysprof-capture-4.a",
+      "-Wl,-z,nodelete",
+      "-pthread",
+      "/usr/lib/libpcre2-8.a",
+      "-pthread",
+      "-lpthread"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "glib_static"
+    ]
+  },
+  {
+    "name": "gmodule-no-export-2.0",
+    "type": "pkgconfig",
+    "version": "2.86.3",
+    "compile_args": [
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libgmodule-2.0.so",
+      "-pthread",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gmodule"
+    ]
+  },
+  {
+    "name": "gio-2.0",
+    "type": "pkgconfig",
+    "version": "2.86.3",
+    "compile_args": [
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libgio-2.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "gio-unix-2.0",
+    "type": "pkgconfig",
+    "version": "2.86.3",
+    "compile_args": [
+      "-I/usr/include/gio-unix-2.0",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libgio-2.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gio_unix"
+    ]
+  },
+  {
+    "name": "pixman-1",
+    "type": "pkgconfig",
+    "version": "0.46.4",
+    "compile_args": [
+      "-I/usr/include/pixman-1"
+    ],
+    "link_args": [
+      "/usr/lib/libpixman-1.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "pixman"
+    ]
+  },
+  {
+    "name": "zlib",
+    "type": "pkgconfig",
+    "version": "1.3.1",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libz.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "zlib"
+    ]
+  },
+  {
+    "name": "liburing",
+    "type": "pkgconfig",
+    "version": "2.13",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/liburing.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "linux_io_uring"
+    ]
+  },
+  {
+    "name": "libseccomp",
+    "type": "pkgconfig",
+    "version": "2.5.6",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libseccomp.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "seccomp"
+    ]
+  },
+  {
+    "name": "xkbcommon",
+    "type": "pkgconfig",
+    "version": "1.13.1",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libxkbcommon.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "xkbcommon"
+    ]
+  },
+  {
+    "name": "slirp",
+    "type": "pkgconfig",
+    "version": "4.9.1",
+    "compile_args": [
+      "-I/usr/include/slirp",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libslirp.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "slirp"
+    ]
+  },
+  {
+    "name": "libpulse",
+    "type": "pkgconfig",
+    "version": "17.0-98-gb096",
+    "compile_args": [
+      "-D_REENTRANT"
+    ],
+    "link_args": [
+      "/usr/lib/libpulse.so",
+      "-pthread"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "pulse"
+    ]
+  },
+  {
+    "name": "alsa",
+    "type": "pkgconfig",
+    "version": "1.2.14",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libasound.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "alsa"
+    ]
+  },
+  {
+    "name": "jack",
+    "type": "pkgconfig",
+    "version": "1.9.22",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libjack.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "jack"
+    ]
+  },
+  {
+    "name": "libpipewire-0.3",
+    "type": "pkgconfig",
+    "version": "1.4.9",
+    "compile_args": [
+      "-I/usr/include/pipewire-0.3",
+      "-I/usr/include/spa-0.2",
+      "-D_REENTRANT"
+    ],
+    "link_args": [
+      "/usr/lib/libpipewire-0.3.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "pipewire"
+    ]
+  },
+  {
+    "name": "sndio",
+    "type": "pkgconfig",
+    "version": "1.10.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libsndio.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "sndio"
+    ]
+  },
+  {
+    "name": "spice-protocol",
+    "type": "pkgconfig",
+    "version": "0.14.5",
+    "compile_args": [
+      "-I/usr/include/spice-1"
+    ],
+    "link_args": [],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "spice_protocol"
+    ]
+  },
+  {
+    "name": "spice-server",
+    "type": "pkgconfig",
+    "version": "0.16.0",
+    "compile_args": [
+      "-I/usr/include/spice-server",
+      "-I/usr/include/spice-1",
+      "-I/usr/include/pixman-1",
+      "-I/usr/include/opus",
+      "-I/usr/include/cacard",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/sysprof-6",
+      "-I/usr/include/nss",
+      "-I/usr/include/nspr",
+      "-I/usr/include/PCSC",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libspice-server.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "spice",
+      "spice_headers",
+      "dep"
+    ]
+  },
+  {
+    "name": "libzstd",
+    "type": "pkgconfig",
+    "version": "1.5.7",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libzstd.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "zstd"
+    ]
+  },
+  {
+    "name": "virglrenderer",
+    "type": "pkgconfig",
+    "version": "1.2.0",
+    "compile_args": [
+      "-I/usr/include/virgl",
+      "-I/usr/include/libdrm"
+    ],
+    "link_args": [
+      "/usr/lib/libvirglrenderer.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "virgl"
+    ]
+  },
+  {
+    "name": "rutabaga_gfx_ffi",
+    "type": "pkgconfig",
+    "version": "0.1.75",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/librutabaga_gfx_ffi.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "rutabaga"
+    ]
+  },
+  {
+    "name": "libcurl",
+    "type": "pkgconfig",
+    "version": "8.17.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libcurl.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "curl"
+    ]
+  },
+  {
+    "name": "libudev",
+    "type": "pkgconfig",
+    "version": "259",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libudev.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libudev"
+    ]
+  },
+  {
+    "name": "ncursesw",
+    "type": "pkgconfig",
+    "version": "6.5.20240427",
+    "compile_args": [
+      "-D_DEFAULT_SOURCE",
+      "-D_XOPEN_SOURCE=600"
+    ],
+    "link_args": [
+      "-lncursesw"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "sdl2",
+    "type": "pkgconfig",
+    "version": "2.32.60",
+    "compile_args": [
+      "-I/usr/include/SDL2",
+      "-D_GNU_SOURCE=1",
+      "-D_REENTRANT"
+    ],
+    "link_args": [
+      "/usr/lib/libSDL2.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "sdl"
+    ]
+  },
+  {
+    "name": "SDL2_image",
+    "type": "pkgconfig",
+    "version": "2.8.8",
+    "compile_args": [
+      "-I/usr/include/SDL2",
+      "-D_GNU_SOURCE=1",
+      "-D_REENTRANT",
+      "-I/usr/include/libpng16",
+      "-DHWY_SHARED_DEFINE",
+      "-DAVIF_DLL",
+      "-I/usr/include/rav1e",
+      "-I/usr/include/svt-av1",
+      "-DEB_DLL",
+      "-I/usr/include/webp"
+    ],
+    "link_args": [
+      "/usr/lib/libSDL2_image.so",
+      "/usr/lib/libSDL2.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "sdl_image"
+    ]
+  },
+  {
+    "name": "libssh",
+    "type": "pkgconfig",
+    "version": "0.11.3",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libssh.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libssh"
+    ]
+  },
+  {
+    "name": "epoxy",
+    "type": "pkgconfig",
+    "version": "1.5.10",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libepoxy.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "opengl",
+      "epoxy"
+    ]
+  },
+  {
+    "name": "gbm",
+    "type": "pkgconfig",
+    "version": "25.3.2-arch1.1",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libgbm.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gbm"
+    ]
+  },
+  {
+    "name": "libcbor",
+    "type": "pkgconfig",
+    "version": "0.12.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libcbor.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libcbor"
+    ]
+  },
+  {
+    "name": "gnutls",
+    "type": "pkgconfig",
+    "version": "3.8.11",
+    "compile_args": [
+      "-I/usr/include/p11-kit-1"
+    ],
+    "link_args": [
+      "/usr/lib/libgnutls.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gnutls"
+    ]
+  },
+  {
+    "name": "capstone",
+    "type": "pkgconfig",
+    "version": "5.0.6",
+    "compile_args": [
+      "-I/usr/include/capstone"
+    ],
+    "link_args": [
+      "/usr/lib/libcapstone.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "capstone"
+    ]
+  },
+  {
+    "name": "gmp",
+    "type": "pkgconfig",
+    "version": "6.3.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libgmp.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gmp"
+    ]
+  },
+  {
+    "name": "gtk+-3.0",
+    "type": "pkgconfig",
+    "version": "3.24.51",
+    "compile_args": [
+      "-I/usr/include/gtk-3.0",
+      "-I/usr/include/pango-1.0",
+      "-I/usr/include/cloudproviders",
+      "-I/usr/include/cairo",
+      "-I/usr/include/gdk-pixbuf-2.0",
+      "-I/usr/include/glycin-2",
+      "-I/usr/include/at-spi2-atk/2.0",
+      "-I/usr/include/at-spi-2.0",
+      "-I/usr/include/atk-1.0",
+      "-I/usr/include/dbus-1.0",
+      "-I/usr/lib/dbus-1.0/include",
+      "-I/usr/include/fribidi",
+      "-I/usr/include/pixman-1",
+      "-I/usr/include/harfbuzz",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-I/usr/include/gio-unix-2.0",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libgtk-3.so",
+      "/usr/lib/libgdk-3.so",
+      "/usr/lib/libz.so",
+      "/usr/lib/libpangocairo-1.0.so",
+      "/usr/lib/libcairo-gobject.so",
+      "/usr/lib/libgdk_pixbuf-2.0.so",
+      "/usr/lib/libatk-1.0.so",
+      "/usr/lib/libpango-1.0.so",
+      "/usr/lib/libcairo.so",
+      "/usr/lib/libharfbuzz.so",
+      "/usr/lib/libgio-2.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": []
+  },
+  {
+    "name": "gtk+-x11-3.0",
+    "type": "pkgconfig",
+    "version": "3.24.51",
+    "compile_args": [
+      "-I/usr/include/gtk-3.0",
+      "-I/usr/include/pango-1.0",
+      "-I/usr/include/cloudproviders",
+      "-I/usr/include/cairo",
+      "-I/usr/include/gdk-pixbuf-2.0",
+      "-I/usr/include/glycin-2",
+      "-I/usr/include/at-spi2-atk/2.0",
+      "-I/usr/include/at-spi-2.0",
+      "-I/usr/include/atk-1.0",
+      "-I/usr/include/dbus-1.0",
+      "-I/usr/lib/dbus-1.0/include",
+      "-I/usr/include/fribidi",
+      "-I/usr/include/pixman-1",
+      "-I/usr/include/harfbuzz",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-I/usr/include/gio-unix-2.0",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libgtk-3.so",
+      "/usr/lib/libgdk-3.so",
+      "/usr/lib/libz.so",
+      "/usr/lib/libpangocairo-1.0.so",
+      "/usr/lib/libcairo-gobject.so",
+      "/usr/lib/libgdk_pixbuf-2.0.so",
+      "/usr/lib/libatk-1.0.so",
+      "/usr/lib/libpango-1.0.so",
+      "/usr/lib/libcairo.so",
+      "/usr/lib/libharfbuzz.so",
+      "/usr/lib/libgio-2.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gtkx11"
+    ]
+  },
+  {
+    "name": "vte-2.91",
+    "type": "pkgconfig",
+    "version": "0.82.2",
+    "compile_args": [
+      "-I/usr/include/vte-2.91",
+      "-I/usr/include/gtk-3.0",
+      "-I/usr/include/pango-1.0",
+      "-I/usr/include/cloudproviders",
+      "-I/usr/include/cairo",
+      "-I/usr/include/gdk-pixbuf-2.0",
+      "-I/usr/include/glycin-2",
+      "-I/usr/include/at-spi2-atk/2.0",
+      "-I/usr/include/at-spi-2.0",
+      "-I/usr/include/atk-1.0",
+      "-I/usr/include/dbus-1.0",
+      "-I/usr/lib/dbus-1.0/include",
+      "-I/usr/include/fribidi",
+      "-I/usr/include/pixman-1",
+      "-I/usr/include/harfbuzz",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-I/usr/include/gio-unix-2.0",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libvte-2.91.so",
+      "/usr/lib/libgtk-3.so",
+      "/usr/lib/libgdk-3.so",
+      "/usr/lib/libz.so",
+      "/usr/lib/libpangocairo-1.0.so",
+      "/usr/lib/libcairo-gobject.so",
+      "/usr/lib/libgdk_pixbuf-2.0.so",
+      "/usr/lib/libatk-1.0.so",
+      "/usr/lib/libpango-1.0.so",
+      "/usr/lib/libcairo.so",
+      "/usr/lib/libharfbuzz.so",
+      "/usr/lib/libgio-2.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "vte"
+    ]
+  },
+  {
+    "name": "x11",
+    "type": "pkgconfig",
+    "version": "1.8.12",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libX11.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "x11"
+    ]
+  },
+  {
+    "name": "libpng",
+    "type": "pkgconfig",
+    "version": "1.6.53",
+    "compile_args": [
+      "-I/usr/include/libpng16"
+    ],
+    "link_args": [
+      "/usr/lib/libpng16.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "png"
+    ]
+  },
+  {
+    "name": "libjpeg",
+    "type": "pkgconfig",
+    "version": "3.1.2",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libjpeg.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "libcacard",
+    "type": "pkgconfig",
+    "version": "2.8.1",
+    "compile_args": [
+      "-I/usr/include/cacard",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/sysprof-6",
+      "-I/usr/include/nss",
+      "-I/usr/include/nspr",
+      "-I/usr/include/PCSC",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libcacard.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "cacard"
+    ]
+  },
+  {
+    "name": "libusbredirparser-0.5",
+    "type": "pkgconfig",
+    "version": "0.15.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libusbredirparser.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "usbredir"
+    ]
+  },
+  {
+    "name": "libusb-1.0",
+    "type": "pkgconfig",
+    "version": "1.0.29",
+    "compile_args": [
+      "-I/usr/include/libusb-1.0"
+    ],
+    "link_args": [
+      "/usr/lib/libusb-1.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libusb"
+    ]
+  },
+  {
+    "name": "libdaxctl",
+    "type": "pkgconfig",
+    "version": "79",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libdaxctl.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libdaxctl"
+    ]
+  },
+  {
+    "name": "libtasn1",
+    "type": "pkgconfig",
+    "version": "4.20.0",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libtasn1.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "tasn1"
+    ]
+  },
+  {
+    "name": "libkeyutils",
+    "type": "pkgconfig",
+    "version": "1.6.3",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libkeyutils.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "keyutils"
+    ]
+  },
+  {
+    "name": "fuse3",
+    "type": "pkgconfig",
+    "version": "3.17.4",
+    "compile_args": [
+      "-I/usr/include/fuse3"
+    ],
+    "link_args": [
+      "/usr/lib/libfuse3.so",
+      "-lpthread"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "fuse"
+    ]
+  },
+  {
+    "name": "libbpf",
+    "type": "pkgconfig",
+    "version": "1.6.2",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libbpf.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libbpf"
+    ]
+  },
+  {
+    "name": "libxdp",
+    "type": "pkgconfig",
+    "version": "1.5.7",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libxdp.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libxdp"
+    ]
+  },
+  {
+    "name": "libdw",
+    "type": "pkgconfig",
+    "version": "0.194",
+    "compile_args": [],
+    "link_args": [
+      "/usr/lib/libdw.so",
+      "/usr/lib/libelf.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "libdw"
+    ]
+  },
+  {
+    "name": "gvnc-1.0",
+    "type": "pkgconfig",
+    "version": "1.5.0",
+    "compile_args": [
+      "-I/usr/include/gvnc-1.0",
+      "-I/usr/include/gdk-pixbuf-2.0",
+      "-I/usr/include/glycin-2",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-I/usr/include/glib-2.0",
+      "-I/usr/lib/glib-2.0/include",
+      "-I/usr/include/libmount",
+      "-I/usr/include/blkid",
+      "-I/usr/include/sysprof-6",
+      "-pthread",
+      "-I/usr/include/p11-kit-1"
+    ],
+    "link_args": [
+      "/usr/lib/libgvnc-1.0.so",
+      "/usr/lib/libgobject-2.0.so",
+      "/usr/lib/libglib-2.0.so"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "gvnc"
+    ]
+  },
+  {
+    "name": "sysprof-capture-4",
+    "type": "pkgconfig",
+    "version": "49.0",
+    "compile_args": [
+      "-I/usr/include/sysprof-6",
+      "-pthread"
+    ],
+    "link_args": [
+      "/usr/lib/libsysprof-capture-4.a",
+      "-Wl,-z,nodelete",
+      "-pthread"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "sysprof"
+    ]
+  }
+]

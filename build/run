@@ -1,0 +1,4 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+exec /home/un1c4on/LolBypass/qemu/build/pyvenv/bin/meson devenv -C /home/un1c4on/LolBypass/qemu/build -w "$PWD" "$@"

@@ -1,0 +1,9 @@
+[options]
+kvm = enabled
+tpm = enabled
+docs = disabled
+plugins = true
+
+[properties]
+native_file = ['/home/un1c4on/LolBypass/qemu/build/config-meson.cross']
+

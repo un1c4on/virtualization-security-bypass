@@ -1,0 +1,42 @@
+{
+  "host": {
+    "c": {
+      "id": "gcc",
+      "exelist": [
+        "cc",
+        "-m64"
+      ],
+      "linker_exelist": [
+        "cc",
+        "-m64"
+      ],
+      "file_suffixes": [
+        "c"
+      ],
+      "default_suffix": "c",
+      "version": "15.2.1",
+      "full_version": "cc (GCC) 15.2.1 20251112",
+      "linker_id": "ld.bfd"
+    }
+  },
+  "build": {
+    "c": {
+      "id": "gcc",
+      "exelist": [
+        "cc",
+        "-m64"
+      ],
+      "linker_exelist": [
+        "cc",
+        "-m64"
+      ],
+      "file_suffixes": [
+        "c"
+      ],
+      "default_suffix": "c",
+      "version": "15.2.1",
+      "full_version": "cc (GCC) 15.2.1 20251112",
+      "linker_id": "ld.bfd"
+    }
+  }
+}
